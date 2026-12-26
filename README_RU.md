@@ -1,4 +1,4 @@
-# StarV2N — Пятиядерный Android VPN-клиент нового поколения
+# StarV2N — Шестиядерный Android VPN-клиент и DNS Changer нового поколения
 
 🇬🇧 **[English](README.md)** | 🇮🇷 **[فارسی](README_FA.md)** | 🇷🇺 **[Русский](README_RU.md)** | 🇨🇳 **[中文](README_ZH.md)**
 
@@ -6,13 +6,17 @@
 
 ---
 
-## Пятиядерная архитектура
+## Шестиядерная архитектура + DNS Changer
 
 1. **Xray-core 26.x** — VLESS, REALITY, XHTTP/SplitHTTP, VMess, Trojan, Shadowsocks, TLS Fragment и Mux (TCP/XUDP/QUIC).
 2. **sing-box 1.13+** — Hysteria2, Hysteria v1, TUIC, WireGuard, AnyTLS, SSH, SOCKS5, HTTP/HTTPS и совместимость с `allowInsecure`.
 3. **Aether v2.5.0** (`@CluvexStudio`) — Rust-ядро WARP/MASQUE (HTTP/3, HTTP/2 + TLS Fragment, Gool, MiM и автопоиск чистых шлюзов).
 4. **MasterDnsVPN** (`@masterking32`) — скоростной DNS-туннель с ARQ и балансировкой по нескольким резолверам.
 5. **DNSTT** (`@anonvector`) — DNS-туннель Noise + KCP + smux поверх UDP, DoH и DoT с uTLS.
+6. **HTTP / SSL / SSH Payload Injector (`libinjector.so`)** — туннели SSH + HTTP Payload / SSL SNI + импорт открытых `.ehi`, `.ovpn` и `.conf`.
+7. **DNS Changer** — мгновенная смена системного DNS без потери скорости + пинг UDP:53.
+
+> **sing-box** включает нативную поддержку **OpenVPN (`.ovpn`)**, **SSTP**, **IKEv2/IPsec**, **OpenConnect** и **ShadowTLS** без root.
 
 ---
 
