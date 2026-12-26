@@ -1,4 +1,4 @@
-# StarV2N — کلاینت اندروید ۵هسته‌ای و پیشرفته VPN
+# StarV2N — کلاینت اندروید ۶هسته‌ای VPN و تغییر DNS و پیشرفته VPN
 
 🇬🇧 **[English](README.md)** | 🇮🇷 **[فارسی](README_FA.md)** | 🇷🇺 **[Русский](README_RU.md)** | 🇨🇳 **[中文](README_ZH.md)**
 
@@ -6,7 +6,7 @@
 
 ---
 
-## معماری ۵هسته‌ای (5-Core Engine)
+## معماری ۶هسته‌ای (6-Core Engine) + تغییر DNS
 
 StarV2N هر پروتکل را به‌طور هوشمند روی بهترین هسته بومی اجرا می‌کند:
 
@@ -15,6 +15,10 @@ StarV2N هر پروتکل را به‌طور هوشمند روی بهترین ه
 3. **Aether v2.5.0** (`@CluvexStudio`) — هسته Rust برای اتصال بدون نیاز به کانفیگ روی WARP/MASQUE (HTTP/3 و HTTP/2 با Fragment، Gool، WireGuard Stealth، MiM و اسکنر خودکار Endpoint سالم).
 4. **MasterDnsVPN** (`@masterking32`) — تونل DNS پرسرعت با پروتکل ARQ کم‌سربار و لودبالانسینگ هوشمند روی چند Resolver.
 5. **DNSTT** (`@anonvector`) — تونل DNS کلاسیک با رمزنگاری Noise + KCP + smux روی UDP، DoH و DoT همراه با uTLS.
+6. **HTTP / SSL / SSH Payload Injector (`libinjector.so`)** — پشتیبانی بومی از SSH + HTTP Payload (`[crlf]`, `[split]`, `[delay_split]`)، تغییر SNI با Fragment و ایمپورت فایل‌های `.ehi` باز.
+7. **بخش اختصاصی DNS Changer** — تغییر فوری DNS کل گوشی با سربار صفر (شکن، الکترو، رادار گیم، ۴۰۳، کلودفلر، ادگارد + DNS دلخواه و تست پینگ واقعی UDP پورت ۵۳).
+
+> **پروتکل‌های سازمانی کامل در `sing-box`:** پشتیبانی بومی بدون روت از **OpenVPN (`.ovpn`)**، **WireGuard (`.conf`)**، **SSTP**، **IKEv2/IPsec**، **OpenConnect** و **ShadowTLS**.
 
 ---
 
