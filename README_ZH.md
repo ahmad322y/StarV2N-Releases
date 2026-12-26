@@ -1,4 +1,4 @@
-# StarV2N — 新一代五核 Android VPN 客户端
+# StarV2N — 新一代六核 Android VPN 客户端与 DNS 切换器
 
 🇬🇧 **[English](README.md)** | 🇮🇷 **[فارسی](README_FA.md)** | 🇷🇺 **[Русский](README_RU.md)** | 🇨🇳 **[中文](README_ZH.md)**
 
@@ -6,13 +6,17 @@
 
 ---
 
-## 五核架构
+## 六核架构 + 零开销 DNS 切换器
 
 1. **Xray-core 26.x** — 完整支持 VLESS、REALITY、XHTTP/SplitHTTP、VMess、Trojan、Shadowsocks、TLS Fragment 与 Mux（TCP/XUDP/QUIC）。
 2. **sing-box 1.13+** — 支持 Hysteria2、Hysteria v1、TUIC、WireGuard、AnyTLS、SSH、SOCKS5、HTTP/HTTPS 代理及 `allowInsecure` 兼容。
 3. **Aether v2.5.0**（`@CluvexStudio`）— 基于 Rust 的零配置 WARP/MASQUE 内核（HTTP/3 与 HTTP/2 + 分片、Gool、MiM 及自动优选节点扫描）。
 4. **MasterDnsVPN**（`@masterking32`）— 低开销 ARQ 多解析器负载均衡 DNS 隧道内核。
 5. **DNSTT**（`@anonvector`）— 基于 Noise + KCP + smux 的 UDP / DoH / DoT（uTLS）DNS 隧道。
+6. **HTTP / SSL / SSH Payload Injector（`libinjector.so`）** — 支持自定义 HTTP Payload、SSL/TLS SNI 伪装分片及未加密 `.ehi` 导入。
+7. **零开销 DNS Changer** — 独立 DNS 标签页，内置 12+ 节点与自定义 IPv4/IPv6 DNS 及真实 UDP:53 测速。
+
+> **sing-box** 原生支持免 Root **OpenVPN（`.ovpn`）**、**WireGuard（`.conf`）**、**SSTP**、**IKEv2/IPsec**、**OpenConnect** 与 **ShadowTLS**。
 
 ---
 
