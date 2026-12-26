@@ -66,4 +66,7 @@ StarV2N stands on the shoulders of remarkable open-source privacy and anti-censo
 | [tun2socks](https://github.com/xjasonlyu/tun2socks) | @xjasonlyu | High-throughput Android TUN-to-SOCKS5 packet forwarding engine |
 | [V2ray-Config](https://github.com/barry-far/V2ray-Config) | @barry-far | Open-source community free server feeds in Free Hub |
 | [Free-v2ray-Configs](https://github.com/0xRadikal/Free-v2ray-Configs) | @0xRadikal | Verified community free server feeds in Free Hub |
-
+| [V2ray-Collector](https://github.com/MohammadBahemmat/V2ray-Collector) | @MohammadBahemmat | Pre-tested community free configs in Free Hub |
+| [Freedom-V2Ray](https://github.com/MahanKenway/Freedom-V2Ray) | @MahanKenway | Auto-updated Iran-focused free configs in Free Hub |
+| [v2ray-config](https://github.com/morpheusadam/v2ray-config) | @morpheusadam | Daily-measured free configs in Free Hub |
+| [SolVPN](https://github.com/SoliSpirit/SolVPN) | @SoliSpirit | Multi-protocol community free configs in Free Hub |
