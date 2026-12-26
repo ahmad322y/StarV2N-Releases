@@ -64,3 +64,4 @@ StarV2N هر پروتکل را به‌طور هوشمند روی بهترین ه
 | [Freedom-V2Ray](https://github.com/MahanKenway/Freedom-V2Ray) | @MahanKenway | Auto-updated Iran-focused free configs in Free Hub |
 | [v2ray-config](https://github.com/morpheusadam/v2ray-config) | @morpheusadam | Daily-measured free configs in Free Hub |
 | [SolVPN](https://github.com/SoliSpirit/SolVPN) | @SoliSpirit | Multi-protocol community free configs in Free Hub |
+| [circle-flags](https://github.com/HatScripts/circle-flags) | @HatScripts | Official circular SVG country flags across Home, Servers, Free Hub & Gaming DNS |
