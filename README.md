@@ -1,4 +1,4 @@
-# StarV2N — Next-Gen 5-Core Android VPN Client
+# StarV2N — Next-Gen 6-Core Android VPN Client & DNS Changer
 
 🇬🇧 **[English](README.md)** | 🇮🇷 **[فارسی](README_FA.md)** | 🇷🇺 **[Русский](README_RU.md)** | 🇨🇳 **[中文](README_ZH.md)**
 
@@ -10,7 +10,7 @@
 
 ---
 
-## 5-Core Architecture
+## 6-Core Architecture + Zero-Overhead DNS Changer
 
 StarV2N automatically routes every profile to the optimal native core:
 
@@ -19,6 +19,10 @@ StarV2N automatically routes every profile to the optimal native core:
 3. **Aether v2.5.0** (`@CluvexStudio`) — Userspace Rust WARP/MASQUE core (HTTP/3 & HTTP/2 + TLS Fragment, Gool, WARP-in-WARP, MiM & automatic clean endpoint discovery).
 4. **MasterDnsVPN** (`@masterking32`) — Low-overhead ARQ DNS tunnel with multi-resolver load balancing and high packet-loss recovery.
 5. **DNSTT** (`@anonvector`) — Noise + KCP + smux DNS tunnel over UDP, DoH, and DoT with uTLS fingerprinting.
+6. **HTTP / SSL / SSH Payload Injector (`libinjector.so`)** — Native SSH + Custom HTTP Payload (`[crlf]`, `[split]`, `[delay_split]`), SSL/TLS SNI spoofing with ClientHello Fragmentation, and unlocked `.ehi` / `.hc` import.
+7. **Zero-Overhead DNS Changer** — System-wide DNS tab (12+ presets + custom IPv4/IPv6 DNS + real UDP:53 ping test) with zero traffic routing overhead.
+
+> **Full Enterprise VPN Protocols in `sing-box`:** Native non-root **OpenVPN (`.ovpn`)**, **WireGuard (`.conf`)**, **SSTP**, **IKEv2/IPsec**, **OpenConnect** (Cisco AnyConnect / GlobalProtect / Fortinet), and **ShadowTLS**.
 
 ---
 
