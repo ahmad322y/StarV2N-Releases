@@ -1,0 +1,47 @@
+# StarV2N — Пятиядерный Android VPN-клиент нового поколения
+
+🇬🇧 **[English](README.md)** | 🇮🇷 **[فارسی](README_FA.md)** | 🇷🇺 **[Русский](README_RU.md)** | 🇨🇳 **[中文](README_ZH.md)**
+
+**StarV2N** — современный и быстрый Android VPN-клиент для обхода жёстких сетевых ограничений. Приложение объединяет **5 нативных ядер** в одном лёгком APK, поддерживает гибкую маршрутизацию, настраиваемые темы оформления и отдельный раздел **Free Hub** для бесплатного подключения без собственных конфигов.
+
+---
+
+## Пятиядерная архитектура
+
+1. **Xray-core 26.x** — VLESS, REALITY, XHTTP/SplitHTTP, VMess, Trojan, Shadowsocks, TLS Fragment и Mux (TCP/XUDP/QUIC).
+2. **sing-box 1.13+** — Hysteria2, Hysteria v1, TUIC, WireGuard, AnyTLS, SSH, SOCKS5, HTTP/HTTPS и совместимость с `allowInsecure`.
+3. **Aether v2.5.0** (`@CluvexStudio`) — Rust-ядро WARP/MASQUE (HTTP/3, HTTP/2 + TLS Fragment, Gool, MiM и автопоиск чистых шлюзов).
+4. **MasterDnsVPN** (`@masterking32`) — скоростной DNS-туннель с ARQ и балансировкой по нескольким резолверам.
+5. **DNSTT** (`@anonvector`) — DNS-туннель Noise + KCP + smux поверх UDP, DoH и DoT с uTLS.
+
+---
+
+## Основные возможности
+
+- **Универсальный парсер подписок:** Base64, URI, массивы Xray JSON, многосерверные профили sing-box и Clash/Mihomo YAML.
+- **Раздел Free Hub:** бесплатные туннели **Aether** в одно касание, встроенный генератор **Cloudflare WARP (X25519)** со сканером IP и живые списки бесплатных серверов с GitHub.
+- **Профессиональные настройки:** настраиваемые Mux и Fragment, Sniffing / `routeOnly`, режимы **VPN / Proxy-Only**, **раздача по LAN/Hotspot**, пользовательские правила маршрутизации, пинг для каждой подписки отдельно и Split Tunneling по приложениям.
+- **Студия тем:** 6 цветовых тем (светлая/тёмная) и 4 анимированных стиля кнопки подключения.
+
+---
+
+## Скачать
+
+Актуальные подписанные APK доступны на странице **[Releases](https://github.com/ahmad322y/StarV2N-Releases/releases/latest)** (`arm64-v8a` рекомендуется для современных устройств Android).
+
+---
+
+## Благодарности проектам с открытым исходным кодом
+
+| Project | Author / Org | Role in StarV2N |
+|---|---|---|
+| [Xray-core](https://github.com/XTLS/Xray-core) | @XTLS | VLESS, REALITY, XHTTP, VMess, Trojan, Shadowsocks, Fragment & Mux engine |
+| [sing-box](https://github.com/SagerNet/sing-box) | @SagerNet | Hysteria2, Hysteria, TUIC, WireGuard, AnyTLS, SSH, SOCKS5 & HTTP engine |
+| [Aether](https://github.com/CluvexStudio/Aether) | @CluvexStudio | Zero-config MASQUE (HTTP/3 & HTTP/2 + Fragment), Gool, WireGuard Stealth & MiM core |
+| [PattNG](https://github.com/patterniha/PattNG) | @patterniha | Architectural inspiration for Android Aether & anti-censorship workflows |
+| [MasterDnsVPN](https://github.com/masterking32/MasterDnsVPN) | @masterking32 | High-speed multi-resolver ARQ DNS tunneling core |
+| [dnstt](https://github.com/anonvector/dnstt) / [SlipNet](https://github.com/anonvector/SlipNet) | @anonvector | Classic Noise + KCP + smux DNS tunneling (UDP, DoH & DoT with uTLS) |
+| [tun2socks](https://github.com/xjasonlyu/tun2socks) | @xjasonlyu | High-throughput Android TUN-to-SOCKS5 packet forwarding engine |
+| [V2ray-Config](https://github.com/barry-far/V2ray-Config) | @barry-far | Open-source community free server feeds in Free Hub |
+| [Free-v2ray-Configs](https://github.com/0xRadikal/Free-v2ray-Configs) | @0xRadikal | Verified community free server feeds in Free Hub |
+
