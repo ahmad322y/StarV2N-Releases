@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://github.com/ahmad322y/StarV2N-Releases/releases/latest">
+    <img src="assets/logo-rounded.png" alt="StarV2N Logo" width="128" height="128" />
+  </a>
+</p>
+
 # StarV2N — Next-Gen 6-Core Android VPN Client & DNS Changer
 
 🇬🇧 **[English](README.md)** | 🇮🇷 **[فارسی](README_FA.md)** | 🇷🇺 **[Русский](README_RU.md)** | 🇨🇳 **[中文](README_ZH.md)**
