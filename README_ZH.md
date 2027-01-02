@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://github.com/ahmad322y/StarV2N-Releases/releases/latest">
+    <img src="assets/logo-rounded.png" alt="StarV2N Logo" width="128" height="128" />
+  </a>
+</p>
+
 # StarV2N — 新一代六核 Android VPN 客户端与 DNS 切换器
 
 🇬🇧 **[English](README.md)** | 🇮🇷 **[فارسی](README_FA.md)** | 🇷🇺 **[Русский](README_RU.md)** | 🇨🇳 **[中文](README_ZH.md)**
